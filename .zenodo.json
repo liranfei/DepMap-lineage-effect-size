@@ -1,0 +1,25 @@
+{
+  "title": "Significance tracks lineage size, but effect size predicts which cancer lineage dependencies replicate: analysis code and results",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Li, Ranfei",
+      "affiliation": "Universiti Sains Malaysia",
+      "orcid": "0009-0003-6908-1793"
+    }
+  ],
+  "description": "Analysis code, intermediate results, figures and supplementary tables for the manuscript 'Significance tracks lineage size, but effect size predicts which cancer lineage dependencies replicate'. The analysis uses DepMap 26Q1 (1,192 cancer cell lines, 467,091 gene-lineage tests) and prioritises 94 gene-lineage pairs; replication is tested in Sanger Project Score screens that share no cell line or patient with the discovery set, in RNA interference screens and in next-generation patient-derived models. run_all.sh reproduces every number, table and figure from the public input files; input datasets are not included, and download instructions and input-file checksums are in the README. The figures and supplementary tables in the manuscript numbering are in figures/genome_biology/.",
+  "keywords": [
+    "DepMap",
+    "CRISPR",
+    "cancer dependencies",
+    "lineage selectivity",
+    "effect size",
+    "replication",
+    "reproducible analysis"
+  ],
+  "license": "mit",
+  "upload_type": "software",
+  "language": "eng",
+  "access_right": "open"
+}

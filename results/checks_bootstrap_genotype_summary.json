@@ -1,0 +1,306 @@
+{
+ "codep_null_all_genes_median_sd": {
+  "observed": 0.3900881179916093,
+  "null_mean": 0.05018077323016238,
+  "null_95pct": 0.07380137502871786,
+  "null_max": 0.10081475604570861,
+  "empirical_p": 0.000999000999000999,
+  "pool_size": 17152
+ },
+ "bootstrap": {
+  "ci_high_lt_minus0_5": 29,
+  "ci_high_lt_0": 93,
+  "median_p_boot": 0.909,
+  "ci_high_lt_minus0_5_other_seeds": {
+   "43": 28,
+   "44": 28,
+   "45": 28
+  },
+  "ci_not_below_0": [
+   {
+    "Gene": "CUL2 (8453)",
+    "Lineage": "cervix",
+    "selectivity": -0.5237272087940176,
+    "sel_ci_low": -0.6098065088354274,
+    "sel_ci_high": 0.023187073858240783
+   }
+  ],
+  "low_n_pairs": [
+   {
+    "Gene": "FOXA1 (3169)",
+    "Lineage": "prostate",
+    "n_target": 5,
+    "sel_ci_low": -2.1361948488978064,
+    "sel_ci_high": -0.03406797157199179
+   },
+   {
+    "Gene": "TUBB4B (10383)",
+    "Lineage": "ampulla of vater",
+    "n_target": 5,
+    "sel_ci_low": -1.9552739963533752,
+    "sel_ci_high": -0.11966086107786772
+   },
+   {
+    "Gene": "DCAF7 (10238)",
+    "Lineage": "myeloid",
+    "n_target": 7,
+    "sel_ci_low": -1.016873625440496,
+    "sel_ci_high": -0.32717796903158747
+   }
+  ]
+ },
+ "comparison_median": {
+  "gt_minus0_5": 40,
+  "between_minus1_and_minus0_5": 41,
+  "le_minus1": 13,
+  "pairs_with_other_lineage_below_minus1": 74
+ },
+ "coverage_lt_0_5": [
+  {
+   "Gene": "DCAF7 (10238)",
+   "Lineage": "myeloid",
+   "coverage": 0.06208053691275168
+  },
+  {
+   "Gene": "SUMO2 (6613)",
+   "Lineage": "lymphoid",
+   "coverage": 0.26426174496644295
+  },
+  {
+   "Gene": "WDR36 (134430)",
+   "Lineage": "myeloid",
+   "coverage": 0.3196308724832215
+  }
+ ],
+ "APC_trunc_CTNNB1": {
+  "n_carrier": 78,
+  "n_other": 1023,
+  "median_carrier": -1.04457766228734,
+  "median_other": -0.1274358179993226,
+  "p_one_sided": 1.3966951654849966e-30,
+  "lineage_adjusted_diff": -0.5381695779463098,
+  "lineage_adjusted_p": 8.926122774871252e-07,
+  "in_bowel": {
+   "n_carrier": 49,
+   "n_other": 9,
+   "median_carrier": -1.3439805271044385,
+   "median_other": -0.524626161083553,
+   "p_one_sided": 0.010784045628731415
+  }
+ },
+ "BRAF_V600_BRAF": {
+  "n_carrier": 79,
+  "n_other": 1067,
+  "median_carrier": -1.2007509501149751,
+  "median_other": -0.0781783570494017,
+  "p_one_sided": 8.345725723023624e-45,
+  "lineage_adjusted_diff": -0.9721212305076862,
+  "lineage_adjusted_p": 6.704381738438026e-43,
+  "in_skin": {
+   "n_carrier": 49,
+   "n_other": 23,
+   "median_carrier": -1.2810113609279086,
+   "median_other": -0.0943907082597959,
+   "p_one_sided": 4.791290034133693e-11
+  }
+ },
+ "bowel_CTNNB1_groups": {
+  "apc_trunc": {
+   "n": 49,
+   "median": -1.3439805271044385
+  },
+  "ctnnb1_hotspot_only": {
+   "n": 4,
+   "median": -1.764150201823293
+  },
+  "neither": {
+   "n": 8,
+   "median": -0.3577716012588157
+  },
+  "other_lineages_without_apc_or_ctnnb1_variant": {
+   "n": 991,
+   "median": -0.1256818383795014
+  },
+  "neither_vs_other_lineages_p_one_sided": 0.1016207031965947
+ },
+ "lineage_given_genotype": {
+  "KRAS_pancreas": {
+   "coef_unadjusted": -1.4785996075915988,
+   "coef_genotype_adjusted": -0.4211725423529317,
+   "ratio": 0.2848455661630765,
+   "p_adjusted": 0.0026255016876281347,
+   "interaction_lineage_effect_in_noncarriers": -0.0268959482353264,
+   "interaction_lineage_effect_in_noncarriers_p": 0.9125703634879926,
+   "interaction_term": -0.4295551864758182,
+   "interaction_term_p": 0.13508399837675159,
+   "carriers_in_lineage": 45,
+   "n_lineage": 48
+  },
+  "CTNNB1_bowel": {
+   "coef_unadjusted": -1.0176711719300502,
+   "coef_genotype_adjusted": -0.5117808482770299,
+   "ratio": 0.5028941198230259,
+   "p_adjusted": 2.5892433801074573e-05,
+   "interaction_lineage_effect_in_noncarriers": -0.5201882221967588,
+   "interaction_lineage_effect_in_noncarriers_p": 0.10922246577746875,
+   "interaction_term": 0.01087934686249889,
+   "interaction_term_p": 0.9752140374192413,
+   "carriers_in_lineage": 53,
+   "n_lineage": 61
+  },
+  "BRAF_skin": {
+   "coef_unadjusted": -0.845021065636197,
+   "coef_genotype_adjusted": -0.19011098421627742,
+   "ratio": 0.22497780463395572,
+   "p_adjusted": 0.001180002718057941,
+   "interaction_lineage_effect_in_noncarriers": -0.04815990404827733,
+   "interaction_lineage_effect_in_noncarriers_p": 0.16839314691591264,
+   "interaction_term": -0.3136281821084194,
+   "interaction_term_p": 0.009621850876797712,
+   "carriers_in_lineage": 49,
+   "n_lineage": 72
+  },
+  "BRAF_skin_without_engineered": {
+   "coef_unadjusted": -0.8753697509123815,
+   "coef_genotype_adjusted": -0.23411174186366937,
+   "ratio": 0.2674432622553602,
+   "p_adjusted": 5.950742640372994e-05,
+   "interaction_lineage_effect_in_noncarriers": -0.04786180317901078,
+   "interaction_lineage_effect_in_noncarriers_p": 0.17106721870973213,
+   "interaction_term": -0.42574415361090945,
+   "interaction_term_p": 0.00028577271193412504,
+   "carriers_in_lineage": 42,
+   "n_lineage": 65
+  }
+ },
+ "BRAF_V600_skin_without_engineered": {
+  "n_carrier": 42,
+  "n_other": 23,
+  "median_carrier": -1.369655147849972,
+  "median_other": -0.0943907082597959,
+  "p_one_sided": 1.9766863917356358e-11,
+  "engineered_skin_models": 7
+ },
+ "cross_release_quantile": {
+  "tail_fraction_26Q1": 0.0005098580691748106,
+  "matched_threshold_22Q1": -0.41331392136442946,
+  "testable": 90,
+  "meet_rule_matched_threshold": 37,
+  "meet_rule_minus0_5": 23,
+  "median_tail_fraction_26Q1": 0.04915617269795423,
+  "matched_median_threshold_22Q1": -1.0529338507160004,
+  "meet_rule_both_matched": 31
+ },
+ "nonblood_comparator_variants": {
+  "adherent_only": 42,
+  "without_suspension": 45,
+  "without_blood": 45,
+  "lost_only_with_adherent_only": [
+   "FERMT2 cns/brain",
+   "GRB2 head and neck",
+   "SCD bowel"
+  ]
+ },
+ "nonblood_vs_adherent": {
+  "n": 52,
+  "lt_minus0_5": 42,
+  "q_lt_0_05": 52,
+  "median_change": 0.008480504448052428,
+  "max_change": 0.1821790831657366,
+  "FERMT2": [
+   {
+    "Lineage": "kidney",
+    "selectivity": -0.92,
+    "selectivity_vs_adherent": -0.779
+   },
+   {
+    "Lineage": "skin",
+    "selectivity": -0.741,
+    "selectivity_vs_adherent": -0.608
+   },
+   {
+    "Lineage": "soft tissue",
+    "selectivity": -0.657,
+    "selectivity_vs_adherent": -0.51
+   },
+   {
+    "Lineage": "cns/brain",
+    "selectivity": -0.621,
+    "selectivity_vs_adherent": -0.482
+   },
+   {
+    "Lineage": "pleura",
+    "selectivity": -0.591,
+    "selectivity_vs_adherent": -0.449
+   },
+   {
+    "Lineage": "ovary/fallopian tube",
+    "selectivity": -0.545,
+    "selectivity_vs_adherent": -0.407
+   }
+  ],
+  "not_below_minus0_5": [
+   {
+    "Gene": "FERMT2 (10979)",
+    "Lineage": "cns/brain",
+    "selectivity": -0.621,
+    "selectivity_vs_adherent": -0.482
+   },
+   {
+    "Gene": "FERMT2 (10979)",
+    "Lineage": "pleura",
+    "selectivity": -0.591,
+    "selectivity_vs_adherent": -0.449
+   },
+   {
+    "Gene": "CCND1 (595)",
+    "Lineage": "esophagus/stomach",
+    "selectivity": -0.589,
+    "selectivity_vs_adherent": -0.407
+   },
+   {
+    "Gene": "GRB2 (2885)",
+    "Lineage": "head and neck",
+    "selectivity": -0.587,
+    "selectivity_vs_adherent": -0.484
+   },
+   {
+    "Gene": "GRB2 (2885)",
+    "Lineage": "kidney",
+    "selectivity": -0.574,
+    "selectivity_vs_adherent": -0.474
+   },
+   {
+    "Gene": "CCND1 (595)",
+    "Lineage": "pancreas",
+    "selectivity": -0.572,
+    "selectivity_vs_adherent": -0.405
+   },
+   {
+    "Gene": "FERMT2 (10979)",
+    "Lineage": "ovary/fallopian tube",
+    "selectivity": -0.545,
+    "selectivity_vs_adherent": -0.407
+   },
+   {
+    "Gene": "PTK2 (5747)",
+    "Lineage": "liver",
+    "selectivity": -0.529,
+    "selectivity_vs_adherent": -0.454
+   },
+   {
+    "Gene": "SCD (6319)",
+    "Lineage": "bowel",
+    "selectivity": -0.51,
+    "selectivity_vs_adherent": -0.5
+   },
+   {
+    "Gene": "NCAPD3 (23310)",
+    "Lineage": "eye",
+    "selectivity": -0.508,
+    "selectivity_vs_adherent": -0.483
+   }
+  ]
+ },
+ "sanger_nonblood_suspension": 7
+}

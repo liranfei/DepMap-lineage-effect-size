@@ -1,0 +1,15 @@
+{
+ "models": 1208,
+ "genes": 18531,
+ "nc": 16,
+ "lines": 1192,
+ "lin_all": 29,
+ "lin_t": 26,
+ "tests": 467091,
+ "sig": 9805,
+ "pairs": 94,
+ "pg": 58,
+ "pl": 21,
+ "perm": 1000,
+ "nullmax": 0
+}
